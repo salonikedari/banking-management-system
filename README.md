@@ -358,5 +358,5 @@ The test context needs a running PostgreSQL database and the environment variabl
 Java Backend Developer | Pune, India
 
 - GitHub: [@salonikedari](https://github.com/salonikedari)
-- LinkedIn: _add your LinkedIn link here_
-- Email: _add your email here_
+- LinkedIn: [_add your LinkedIn link here_](https://www.linkedin.com/in/saloni-kedari-b92057345/)
+- Email: kedarisaloni5@gmail.com
